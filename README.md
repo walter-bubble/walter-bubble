@@ -11,24 +11,11 @@ Software Developer specializing in **Java** and **Spring Boot**, building full-s
 
 ### 🛠️ Tech Stack
 
-![Java](https://shields.io)
-![Python](https://shields.io)
-![JavaScript](https://shields.io)
-![SQL](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![Spring Boot](https://shields.io)
-![Spring Security](https://shields.io)
-![PostgreSQL](https://shields.io)
-![React](https://shields.io)
-![Vite](https://shields.io)
-![Tailwind CSS](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-![Docker](https://shields.io)
-![Apache Maven](https://shields.io)
-![IntelliJ IDEA](https://shields.io)
-![VS Code](https://shields.io)
+- **Languages:** Java, Python, JavaScript, SQL, HTML, CSS
+- **Backend:** Spring Boot, Spring Security, Spring Data JPA
+- **Frontend:** React, Vite, Tailwind CSS
+- **Databases:** PostgreSQL
+- **Tools & DevOps:** Git, GitHub, Docker, Maven, IntelliJ IDEA, VS Code
 
 ---
 
