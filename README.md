@@ -1,16 +1,26 @@
-## Hi there 👋
+### Hi there 👋
 
-<!--
-**walter-bubble/walter-bubble** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi, I'm Walter Munene 👋
 
-Here are some ideas to get you started:
+Software Developer specializing in **Java** and **Spring Boot**, building full-stack web applications and scalable backend systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🚀 Currently working on: **C-ACAIS** — building and deploying a Python-powered solution
+- 🎯 Interested in: Backend engineering, RESTful APIs, cloud deployment, and scalable web apps
+
+---
+
+### 🛠️ Tech Stack
+
+- **Languages:** Java, Python, JavaScript, SQL, HTML, CSS
+- **Backend:** Spring Boot, Spring Security, Spring Data JPA
+- **Frontend:** React, Vite, Tailwind CSS
+- **Databases:** PostgreSQL
+- **Tools & DevOps:** Git, GitHub, Docker, Maven, IntelliJ IDEA, VS Code
+
+---
+
+### 🚀 Featured Projects
+
+- **NASMS (National Agricultural Support & Monitoring System)** *(Completed & Deployed)* — End-to-end agricultural portal connecting farmers, agrovets, and administrators with seasonal loans, M-Pesa Daraja STK Push payments, and harvest trading (`Java`, `Spring Boot`, `PostgreSQL`, `React`, `Vite`, `Docker`)
+- **Security Starter Toolkit** *(Completed)* — Reusable Spring Boot starter dependency providing JWT authentication, BCrypt password encryption, CORS configuration, and rate limiting (`Java`, `Spring Boot`, `Maven`)
+- **C-ACAIS** *(In Development / Deployment)* — Active project built with `Python`
