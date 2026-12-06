@@ -22,5 +22,14 @@ Software Developer specializing in **Java** and **Spring Boot**, building full-s
 ### 🚀 Featured Projects
 
 - **NASMS (National Agricultural Support & Monitoring System)** *(Completed & Deployed)* — End-to-end agricultural portal connecting farmers, agrovets, and administrators with seasonal loans, M-Pesa Daraja STK Push payments, and harvest trading (`Java`, `Spring Boot`, `PostgreSQL`, `React`, `Vite`, `Docker`)
+- **PaymentKit** *(Completed)* — Reusable Spring Boot starter unifying Safaricom M-Pesa (STK Push, C2B, B2C, Reversals) and PayPal REST APIs with OAuth token caching and a shared transaction ledger (`Java`, `Spring Boot`, `Flyway`, `Caffeine`, `Maven`)
 - **Security Starter Toolkit** *(Completed)* — Reusable Spring Boot starter dependency providing JWT authentication, BCrypt password encryption, CORS configuration, and rate limiting (`Java`, `Spring Boot`, `Maven`)
 - **C-ACAIS** *(In Development / Deployment)* — Active project built with `Python`
+
+---
+
+### 💻 Languages & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev" alt="Tech Stack Icons" />
+</p>
