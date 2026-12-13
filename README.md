@@ -28,6 +28,13 @@
 
 ## 🚀 Featured Projects
 
+### ✅ KejaPay: Automated Rent Collection & Property Management Platform
+*Completed*
+
+Full-stack residential and hostel rental platform featuring public vacant room browsing, self-service tenant unit booking, bulk monthly rent invoicing, M-Pesa Daraja STK Push payments with real-time status polling, digital rent receipts, and post-payment landlord notifications.
+
+`Java` `Spring Boot` `PostgreSQL` `React` `Vite` `Tailwind CSS` `M-Pesa Daraja`
+
 ### ✅ NASMS: National Agricultural Support & Monitoring System
 *Completed & Deployed*
 
