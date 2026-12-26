@@ -181,24 +181,30 @@ The system aims to use historical climate and agricultural production data to ev
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=walter-bubble&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=walter-bubble\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="Walter's GitHub Statistics" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=walter-bubble&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=walter-bubble\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Programming Languages" />
-\</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=walter-bubble&show_icons=true&theme=tokyonight&hide_border=true" alt="Walter's GitHub Statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=walter-bubble&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Programming Languages" />
+</p>
 
 ### 📈 Contribution Activity
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=walter-bubble&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=walter-bubble\&theme=tokyo-night\&hide_border=true)" width="100%" alt="GitHub Contribution Activity Graph" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=walter-bubble&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Contribution Activity Graph" />
+</p>
 
-\<p align="center">
-&#x20; \<strong>163 GitHub contributions in the last year\</strong>
-\</p>
+<p align="center">
+  <strong>163 GitHub contributions in the last year</strong>
+</p>
 
-\<sub>Contribution count recorded from my GitHub profile on December 27, 2026. The number above is a historical snapshot and does not update automatically.\</sub>
+<p align="center">
+  <sub>Historical contribution count recorded on December 27, 2026. This number does not update automatically.</sub>
+</p>
 
-🔗 [View My GitHub Achievements](https://github.com/walter-bubble?tab=achievements)
+<p align="center">
+  <a href="https://github.com/walter-bubble?tab=achievements">
+    <img src="https://img.shields.io/badge/GitHub-Achievements-6e40c9?style=for-the-badge&logo=github" alt="GitHub Achievements" />
+  </a>
+</p>
 
 ---
 
@@ -206,17 +212,17 @@ The system aims to use historical climate and agricultural production data to ev
 
 I'm interested in software engineering opportunities, backend development, collaborative projects, and building technology that solves real-world problems.
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/walter-bubble](https://github.com/walter-bubble)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub Profile" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:walternjagi1313\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/walter-bubble">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
+  </a>
+  <a href="mailto:walternjagi1313@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<em>"Building software that solves real-world problems, one system at a time."\</em> 🚀
-\</p>
+<p align="center">
+  <em>"Building software that solves real-world problems, one system at a time."</em> 🚀
+</p>
