@@ -1,10 +1,21 @@
 # 👋 Hi, I'm Walter Munene
 
-\<p align="center">   \<strong>Software Developer | Java Backend Engineer | Full-Stack Developer\</strong> \</p>
+<p align="center">
+  <b>Software Developer | Java Backend Engineer | Full-Stack Developer</b>
+</p>
 
-\<p align="center">   Building scalable backend systems, RESTful APIs, and practical software solutions using Java, Spring Boot, Python, and modern web technologies. \</p>
+<p align="center">
+  Building scalable backend systems, RESTful APIs, and practical software solutions using Java, Spring Boot, Python, and modern web technologies.
+</p>
 
-\<p align="center">   \<a href="[https://github.com/walter-bubble](https://github.com/walter-bubble)">     \<img src="[https://img.shields.io/badge/GitHub-walter--bubble-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-walter--bubble-181717?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a>   \<img src="[https://img.shields.io/badge/Java-25-orange?style=for-the-badge&logo=openjdk](https://img.shields.io/badge/Java-25-orange?style=for-the-badge\&logo=openjdk)" alt="Java 25" />   \<img src="[https://img.shields.io/badge/Spring%20Boot-Backend-brightgreen?style=for-the-badge&logo=springboot](https://img.shields.io/badge/Spring%20Boot-Backend-brightgreen?style=for-the-badge\&logo=springboot)" alt="Spring Boot" />   \<img src="[https://img.shields.io/badge/Python-AI%20%26%20Data-blue?style=for-the-badge&logo=python](https://img.shields.io/badge/Python-AI%20%26%20Data-blue?style=for-the-badge\&logo=python)" alt="Python" /> \</p>
+<p align="center">
+  <a href="https://github.com/walter-bubble">
+    <img src="https://img.shields.io/badge/GitHub-walter--bubble-181717?style=for-the-badge&logo=github" />
+  </a>
+  <img src="https://img.shields.io/badge/Java-25-orange?style=for-the-badge&logo=openjdk" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-Backend-brightgreen?style=for-the-badge&logo=springboot" />
+  <img src="https://img.shields.io/badge/Python-AI%20%26%20Data-blue?style=for-the-badge&logo=python" />
+</p>
 
 ---
 
