@@ -39,17 +39,17 @@ I also work with Python and modern frontend technologies to develop full-stack s
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
+### 💻 Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,js,html,css](https://skillicons.dev/icons?i=java,python,js,html,css)" alt="Programming Languages" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,python,js,html,css" alt="Java, Python, JavaScript, HTML and CSS" />
+</p>
 
-### Backend Development
+### ⚙️ Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=spring,maven](https://skillicons.dev/icons?i=spring,maven)" alt="Backend Technologies" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=spring,maven" alt="Spring Boot and Maven" />
+</p>
 
 - Spring Boot
 - Spring Security
@@ -57,24 +57,23 @@ I also work with Python and modern frontend technologies to develop full-stack s
 - RESTful API Development
 - JWT Authentication and Authorization
 
-### Frontend Development
+### 🌐 Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,vite,tailwind](https://skillicons.dev/icons?i=react,vite,tailwind)" alt="Frontend Technologies" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind" alt="React, Vite and Tailwind CSS" />
+</p>
 
-### Databases
+### 🗄️ Databases
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres](https://skillicons.dev/icons?i=postgres)" alt="PostgreSQL" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" />
+</p>
 
-### Tools and Development Environment
+### 🔧 Tools and Development Environment
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,docker,idea,vscode,postman](https://skillicons.dev/icons?i=git,github,docker,idea,vscode,postman)" alt="Development Tools" />
-\</p>
-
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,idea,vscode,postman" alt="Git, GitHub, Docker, IntelliJ IDEA, VS Code and Postman" />
+</p>
 ---
 
 ## 🚀 Featured Projects
