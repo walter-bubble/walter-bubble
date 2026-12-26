@@ -179,32 +179,22 @@ The system aims to use historical climate and agricultural production data to ev
 
 ---
 
+
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=walter-bubble&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=walter-bubble\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="Walter's GitHub Statistics" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=walter-bubble&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=walter-bubble\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Programming Languages" />
-\</p>
+![GitHub Statistics](https://github-readme-stats.vercel.app/api?username=walter-bubble&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=walter-bubble&layout=compact&theme=tokyonight&hide_border=true)
 
 ### 📈 Contribution Activity
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=walter-bubble&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=walter-bubble\&theme=tokyo-night\&hide_border=true)" width="100%" alt="GitHub Contribution Activity Graph" />
-\</p>
+![GitHub Contribution Activity](https://github-readme-activity-graph.vercel.app/graph?username=walter-bubble&theme=tokyo-night&hide_border=true)
 
-\<p align="center">
-&#x20; \<strong>163 GitHub contributions in the last year\</strong>
-\</p>
+**163 GitHub contributions in the last year**
 
-\<p align="center">
-&#x20; \<sub>Historical contribution count recorded on December 27, 2026. This number does not update automatically.\</sub>
-\</p>
+<sub>Historical contribution count recorded on December 27, 2026.</sub>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/walter-bubble?tab=achievements](https://github.com/walter-bubble?tab=achievements)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Achievements-6e40c9?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Achievements-6e40c9?style=for-the-badge\&logo=github)" alt="GitHub Achievements" />
-&#x20; \</a>
-\</p>
+[![GitHub Achievements](https://img.shields.io/badge/GitHub-Achievements-6e40c9?style=for-the-badge&logo=github)](https://github.com/walter-bubble?tab=achievements)
 
 ---
 
@@ -212,8 +202,10 @@ The system aims to use historical climate and agricultural production data to ev
 
 I'm interested in software engineering opportunities, backend development, collaborative projects, and building technology that solves real-world problems.
 
-\<p align="center">   \<a href="[https://github.com/walter-bubble](https://github.com/walter-bubble)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub Profile" />   \</a>   \<a href="mailto\:walternjagi1313\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/walter-bubble)
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:walternjagi1313@gmail.com)
 
 ---
 
-\<p align="center">   \<em>"Building software that solves real-world problems, one system at a time."\</em> 🚀 \</p>
+*"Building software that solves real-world problems, one system at a time."* 🚀
