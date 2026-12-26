@@ -1,21 +1,10 @@
 # 👋 Hi, I'm Walter Munene
 
-\<p align="center">
-&#x20; \<b>Software Developer | Java Backend Engineer | Full-Stack Developer\</b>
-\</p>
+\<p align="center">   \<strong>Software Developer | Java Backend Engineer | Full-Stack Developer\</strong> \</p>
 
-\<p align="center">
-&#x20; Building scalable backend systems, RESTful APIs, and practical software solutions using Java, Spring Boot, Python, and modern web technologies.
-\</p>
+\<p align="center">   Building scalable backend systems, RESTful APIs, and practical software solutions using Java, Spring Boot, Python, and modern web technologies. \</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/walter-bubble](https://github.com/walter-bubble)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-walter--bubble-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-walter--bubble-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Java-25-orange?style=for-the-badge&logo=openjdk](https://img.shields.io/badge/Java-25-orange?style=for-the-badge\&logo=openjdk)" />
-&#x20; \<img src="[https://img.shields.io/badge/Spring%20Boot-Backend-brightgreen?style=for-the-badge&logo=springboot](https://img.shields.io/badge/Spring%20Boot-Backend-brightgreen?style=for-the-badge\&logo=springboot)" />
-&#x20; \<img src="[https://img.shields.io/badge/Python-AI%20%26%20Data-blue?style=for-the-badge&logo=python](https://img.shields.io/badge/Python-AI%20%26%20Data-blue?style=for-the-badge\&logo=python)" />
-\</p>
+\<p align="center">   \<a href="[https://github.com/walter-bubble](https://github.com/walter-bubble)">     \<img src="[https://img.shields.io/badge/GitHub-walter--bubble-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-walter--bubble-181717?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a>   \<img src="[https://img.shields.io/badge/Java-25-orange?style=for-the-badge&logo=openjdk](https://img.shields.io/badge/Java-25-orange?style=for-the-badge\&logo=openjdk)" alt="Java 25" />   \<img src="[https://img.shields.io/badge/Spring%20Boot-Backend-brightgreen?style=for-the-badge&logo=springboot](https://img.shields.io/badge/Spring%20Boot-Backend-brightgreen?style=for-the-badge\&logo=springboot)" alt="Spring Boot" />   \<img src="[https://img.shields.io/badge/Python-AI%20%26%20Data-blue?style=for-the-badge&logo=python](https://img.shields.io/badge/Python-AI%20%26%20Data-blue?style=for-the-badge\&logo=python)" alt="Python" /> \</p>
 
 ---
 
@@ -27,8 +16,8 @@ My primary focus is Java backend development, particularly using Spring Boot to 
 
 I also work with Python and modern frontend technologies to develop full-stack solutions.
 
-- 💻 **Primary Focus:** Java, Spring Boot, Backend Engineering.
-- 🔧 **Backend Development:** REST APIs, Spring Security, JWT Authentication, Spring Data JPA.
+- 💻 **Primary Focus:** Java, Spring Boot, and Backend Engineering.
+- 🔧 **Backend Development:** REST APIs, Spring Security, JWT Authentication, and Spring Data JPA.
 - 🗄️ **Database Management:** PostgreSQL and relational database design.
 - 🌐 **Frontend Development:** React, JavaScript, Vite, and Tailwind CSS.
 - 🐍 **Additional Interests:** Python, AI-related development, and data engineering.
@@ -42,34 +31,38 @@ I also work with Python and modern frontend technologies to develop full-stack s
 ### Programming Languages
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,js,html,css](https://skillicons.dev/icons?i=java,python,js,html,css)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,js,html,css](https://skillicons.dev/icons?i=java,python,js,html,css)" alt="Programming Languages" />
 \</p>
 
 ### Backend Development
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=spring,maven](https://skillicons.dev/icons?i=spring,maven)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=spring,maven](https://skillicons.dev/icons?i=spring,maven)" alt="Backend Technologies" />
 \</p>
 
 - Spring Boot
 - Spring Security
 - Spring Data JPA
 - RESTful API Development
-- JWT Authentication & Authorization
+- JWT Authentication and Authorization
 
 ### Frontend Development
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,vite,tailwind](https://skillicons.dev/icons?i=react,vite,tailwind)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,vite,tailwind](https://skillicons.dev/icons?i=react,vite,tailwind)" alt="Frontend Technologies" />
 \</p>
 
 ### Databases
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=postgres](https://skillicons.dev/icons?i=postgres)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=postgres](https://skillicons.dev/icons?i=postgres)" alt="PostgreSQL" />
+\</p>
 
-### Tools & Development Environment
+### Tools and Development Environment
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,docker,idea,vscode,postman](https://skillicons.dev/icons?i=git,github,docker,idea,vscode,postman)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,docker,idea,vscode,postman](https://skillicons.dev/icons?i=git,github,docker,idea,vscode,postman)" alt="Development Tools" />
+\</p>
 
 ---
 
@@ -94,9 +87,13 @@ The system integrates customer ordering, quotation generation, staged payments, 
 - Employee registration and payroll management.
 - Financial approval controls and profit margin analytics.
 
+**Technologies:**
+
 `Java 25` `Spring Boot 4.2` `Spring Security` `PostgreSQL` `React` `Vite` `Tailwind CSS` `M-Pesa Daraja` `Cloudinary` `OpenPDF`
 
 🔗 [View Repository](https://github.com/walter-bubble/commercial-fleet-fabrication-erp)
+
+---
 
 ### ✅ KejaPay – Automated Rent Collection & Property Management Platform
 
@@ -104,7 +101,11 @@ The system integrates customer ordering, quotation generation, staged payments, 
 
 A full-stack residential and hostel rental management platform featuring public vacant room browsing, self-service tenant unit booking, bulk monthly rent invoicing, M-Pesa Daraja STK Push payments with real-time status polling, digital rent receipts, and post-payment landlord notifications.
 
+**Technologies:**
+
 `Java` `Spring Boot` `PostgreSQL` `React` `Vite` `Tailwind CSS` `M-Pesa Daraja`
+
+---
 
 ### ✅ NASMS – National Agricultural Support & Monitoring System
 
@@ -114,9 +115,13 @@ An agricultural management platform connecting farmers, agrovets, and administra
 
 Features include seasonal agricultural loans, agrovet product management, M-Pesa Daraja STK Push payments, and agricultural harvest trading.
 
+**Technologies:**
+
 `Java` `Spring Boot` `PostgreSQL` `React` `Vite` `Docker`
 
 🌐 [View Deployed Application](https://nasms-frontend-version-3-0.vercel.app/)
+
+---
 
 ### ✅ PaymentKit
 
@@ -126,9 +131,13 @@ A reusable Spring Boot payment integration toolkit that unifies Safaricom M-Pesa
 
 Features include OAuth token caching, payment processing, and a shared transaction ledger.
 
+**Technologies:**
+
 `Java` `Spring Boot` `Flyway` `Caffeine` `Maven`
 
 🔗 [View Repository](https://github.com/walter-bubble/PaymentKit)
+
+---
 
 ### ✅ Security Starter Toolkit
 
@@ -138,9 +147,13 @@ A reusable Spring Boot starter dependency designed to simplify security implemen
 
 Features include JWT authentication, BCrypt password encryption, CORS configuration, and rate limiting.
 
+**Technologies:**
+
 `Java` `Spring Boot` `Spring Security` `Maven`
 
 🔗 [View Repository](https://github.com/walter-bubble/security-starter)
+
+---
 
 ### 🚧 C-ACAIS – Climate-Informed Maize Planting Decision Support
 
@@ -150,13 +163,18 @@ A Python-powered decision support project focused on helping smallholder farmers
 
 The system aims to use historical climate and agricultural production data to evaluate planting conditions, assess potential risks, and provide data-driven planting recommendations.
 
+**Technologies:**
+
 `Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib`
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=walter-bubble&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=walter-bubble\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=walter-bubble&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=walter-bubble\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" /> \</p>
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=walter-bubble&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=walter-bubble\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="Walter's GitHub Statistics" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=walter-bubble&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=walter-bubble\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Programming Languages" />
+\</p>
 
 ### 📈 Contribution Activity
 
@@ -165,10 +183,10 @@ The system aims to use historical climate and agricultural production data to ev
 \</p>
 
 \<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub%20Contributions-163%20in%20the%20last%20year-2ea44f?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub%20Contributions-163%20in%20the%20last%20year-2ea44f?style=for-the-badge\&logo=github)" alt="163 GitHub contributions in the last year" />
+&#x20; \<strong>163 GitHub contributions in the last year\</strong>
 \</p>
 
-\<sub>Contribution count based on my GitHub profile as of December 27, 2026. This badge is static and should be updated periodically.\</sub>
+\<sub>Contribution count recorded from my GitHub profile on December 27, 2026. The number above is a historical snapshot and does not update automatically.\</sub>
 
 🔗 [View My GitHub Achievements](https://github.com/walter-bubble?tab=achievements)
 
@@ -178,10 +196,17 @@ The system aims to use historical climate and agricultural production data to ev
 
 I'm interested in software engineering opportunities, backend development, collaborative projects, and building technology that solves real-world problems.
 
-\<p align="center">   \<a href="[https://github.com/walter-bubble](https://github.com/walter-bubble)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="mailto\:walternjagi1313\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/walter-bubble](https://github.com/walter-bubble)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub Profile" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:walternjagi1313\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />
+&#x20; \</a>
+\</p>
 
 ---
 
 \<p align="center">
-&#x20; \<i>"Building software that solves real-world problems, one system at a time."\</i> 🚀
+&#x20; \<em>"Building software that solves real-world problems, one system at a time."\</em> 🚀
 \</p>
